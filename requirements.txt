@@ -1,0 +1,21 @@
+# Entorno base compartido; geoespacial binario compatible con Python 3.13/Windows.
+numpy
+pandas
+matplotlib
+seaborn
+scipy
+scikit-learn
+geopandas
+shapely
+pyproj
+rasterio
+rioxarray
+xarray
+jupyter
+ipykernel
+notebook
+requests
+tqdm
+python-dotenv
+pystac-client
+planetary-computer
