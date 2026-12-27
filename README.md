@@ -1,4 +1,4 @@
-# Prueba técnica Sanzar: IA y Observación de la Tierra
+﻿# Prueba técnica Sanzar: IA y Observación de la Tierra
 
 Proyecto de trabajo para dos análisis independientes: evolución de inundación en Doñana con Sentinel‑2 L2A y deformación del terreno en Lorca con datos EGMS InSAR.
 
@@ -10,7 +10,7 @@ Proyecto de trabajo para dos análisis independientes: evolución de inundación
 
 ## Tecnologías
 
-Python 3.13, Jupyter, NumPy, pandas, GeoPandas, Rasterio, xarray/rioxarray, scikit-learn, SciPy y Matplotlib. Se recomienda Microsoft Planetary Computer para consultar Sentinel‑2: ofrece catálogo STAC y datos accesibles con tokens SAS públicos temporales, sin crear cuenta; el flujo STAC es reproducible en local. CDSE es la fuente Copernicus oficial y dispone de STAC/OData y APIs de descarga/proceso, aunque las APIs de Sentinel Hub requieren configuración de cuenta/token para algunas operaciones. Earth Engine tiene catálogo y potentes operaciones de servidor, pero exige autenticación y proyecto de Google Cloud. Fuentes: [Planetary Computer SAS](https://planetarycomputer.microsoft.com/docs/concepts/sas/), [CDSE APIs](https://documentation.dataspace.copernicus.eu/APIs.html), [Earth Engine autenticación](https://developers.google.com/earth-engine/guides/auth).
+Python 3.13, Jupyter, NumPy, pandas, SciPy y Matplotlib. La Parte A usa STAC y recortes remotos de Microsoft Planetary Computer con requests/tifffile, más Shapely y pyproj para la geometría del AOI; no requiere Rasterio/GDAL ni Stackstac/Xarray/Dask. CDSE es la fuente Copernicus oficial y dispone de STAC/OData y APIs de descarga/proceso, aunque las APIs de Sentinel Hub requieren configuración de cuenta/token para algunas operaciones. Earth Engine tiene catálogo y potentes operaciones de servidor, pero exige autenticación y proyecto de Google Cloud. Fuentes: [Planetary Computer SAS](https://planetarycomputer.microsoft.com/docs/concepts/sas/), [CDSE APIs](https://documentation.dataspace.copernicus.eu/APIs.html), [Earth Engine autenticación](https://developers.google.com/earth-engine/guides/auth).
 
 ## Instalación en Windows 11
 

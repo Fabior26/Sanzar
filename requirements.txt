@@ -1,32 +1,25 @@
-# Análisis de datos
+﻿# Análisis tabular y temporal (Parte B y tablas de Parte A)
 numpy
 pandas
 scipy
-scikit-learn
 
-# Visualización
+# Gráficos
 matplotlib
-seaborn
 
-# Procesamiento geoespacial
-geopandas
+# AOI, geometrías y transformación de coordenadas
 shapely
 pyproj
-rasterio
-rioxarray
-xarray
-stackstac
 
-# Consulta de imágenes satelitales
+# Catálogo STAC y acceso a Sentinel-2 L2A en Planetary Computer
 pystac-client
 planetary-computer
-
-# Utilidades
 requests
-tqdm
-python-dotenv
 
-# Entorno de trabajo
+# Lectura de GeoTIFF pequeños devueltos por la API remota
+# (sin lectura local de COG ni librerías GDAL)
+tifffile
+
+# Notebooks
 jupyter
 ipykernel
 notebook
