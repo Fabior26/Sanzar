@@ -1,21 +1,32 @@
-# Entorno base compartido; geoespacial binario compatible con Python 3.13/Windows.
+# Análisis de datos
 numpy
 pandas
-matplotlib
-seaborn
 scipy
 scikit-learn
+
+# Visualización
+matplotlib
+seaborn
+
+# Procesamiento geoespacial
 geopandas
 shapely
 pyproj
 rasterio
 rioxarray
 xarray
-jupyter
-ipykernel
-notebook
+stackstac
+
+# Consulta de imágenes satelitales
+pystac-client
+planetary-computer
+
+# Utilidades
 requests
 tqdm
 python-dotenv
-pystac-client
-planetary-computer
+
+# Entorno de trabajo
+jupyter
+ipykernel
+notebook
